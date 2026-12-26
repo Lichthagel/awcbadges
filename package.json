@@ -16,7 +16,7 @@
     "@astrojs/svelte": "^9.0.0",
     "@catppuccin/tailwindcss": "^1.0.0",
     "@egoist/tailwindcss-icons": "^1.8.1",
-    "@fontsource-variable/gabarito": "^5.0.2",
+    "@fontsource-variable/gabarito": "^6.0.0",
     "@iconify-json/lucide": "^1.1.165",
     "@lichthagel/eslint-config": "^1.0.0",
     "@tailwindcss/vite": "^4.1.11",
